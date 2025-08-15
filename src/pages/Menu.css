@@ -7,27 +7,46 @@
 }
 
 .menu-hero {
-  background: linear-gradient(rgba(139, 69, 19, 0.8), rgba(160, 82, 45, 0.8)),
+  background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)),
               url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&h=400&fit=crop');
   background-size: cover;
   background-position: center;
-  color: white;
+  color: var(--text-dark);
   text-align: center;
   padding: 80px 20px;
+  position: relative;
+}
+
+.menu-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(139, 69, 19, 0.1), rgba(101, 67, 33, 0.15));
+  z-index: 1;
+}
+
+.menu-hero .hero-content {
+  position: relative;
+  z-index: 2;
 }
 
 .menu-hero h1 {
   font-size: 3rem;
   margin-bottom: 1rem;
-  font-weight: 300;
+  color: var(--text-dark);
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
 .menu-hero p {
-  color: #f0f0f0;
   font-size: 1.3rem;
-  opacity: 0.9;
   max-width: 600px;
   margin: 0 auto;
+  color: var(--text-light);
+  font-weight: 400;
 }
 
 .menu-content {
